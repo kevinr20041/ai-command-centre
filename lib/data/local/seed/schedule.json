@@ -1,0 +1,10 @@
+[
+  { "id": "sched-1", "agentId": "agent-youtube", "title": "Research topics", "startsAt": "2026-08-03T09:00:00.000Z", "recurrence": "weekly", "taskId": null },
+  { "id": "sched-2", "agentId": "agent-youtube", "title": "Create scripts", "startsAt": "2026-08-03T14:00:00.000Z", "recurrence": "weekly", "taskId": null },
+  { "id": "sched-3", "agentId": "agent-youtube", "title": "Generate voiceover + edit", "startsAt": "2026-08-04T14:00:00.000Z", "recurrence": "weekly", "taskId": "task-yt-5" },
+  { "id": "sched-4", "agentId": "agent-youtube", "title": "Upload checkpoint (needs approval)", "startsAt": "2026-08-05T18:00:00.000Z", "recurrence": "once", "taskId": "task-yt-7" },
+  { "id": "sched-5", "agentId": "agent-research", "title": "Market analysis", "startsAt": "2026-08-05T10:00:00.000Z", "recurrence": "weekly", "taskId": "task-res-2" },
+  { "id": "sched-6", "agentId": "agent-research", "title": "Competitor scan", "startsAt": "2026-08-07T10:00:00.000Z", "recurrence": "weekly", "taskId": null },
+  { "id": "sched-7", "agentId": "agent-social", "title": "Draft weekly post sets", "startsAt": "2026-08-04T13:00:00.000Z", "recurrence": "weekly", "taskId": "task-soc-1" },
+  { "id": "sched-8", "agentId": "agent-social", "title": "Review + queue approved posts", "startsAt": "2026-08-06T11:00:00.000Z", "recurrence": "weekly", "taskId": null }
+]

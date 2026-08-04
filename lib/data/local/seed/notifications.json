@@ -1,0 +1,6 @@
+[
+  { "id": "notif-1", "agentId": "agent-research", "category": "task_completed", "title": "Research Agent", "message": "Found 20 new opportunities.", "createdAt": "2026-08-03T17:40:00.000Z", "dispatchedToDiscord": true, "dispatchedAt": "2026-08-03T17:40:05.000Z" },
+  { "id": "notif-2", "agentId": "agent-youtube", "category": "agent_update", "title": "YouTube Agent", "message": "Script for video #14 finished — ready for your review.", "createdAt": "2026-08-04T08:00:00.000Z", "dispatchedToDiscord": true, "dispatchedAt": "2026-08-04T08:00:05.000Z" },
+  { "id": "notif-3", "agentId": "agent-social", "category": "task_completed", "title": "Social Media Agent", "message": "Drafted the Bull Power Solutions Instagram carousel — awaiting approval.", "createdAt": "2026-08-04T07:50:00.000Z", "dispatchedToDiscord": true, "dispatchedAt": "2026-08-04T07:50:04.000Z" },
+  { "id": "notif-4", "agentId": null, "category": "daily_report", "title": "System", "message": "Daily AI report ready — 3 agents active, 4 tasks completed today.", "createdAt": "2026-08-04T08:05:00.000Z", "dispatchedToDiscord": true, "dispatchedAt": "2026-08-04T08:05:03.000Z" }
+]

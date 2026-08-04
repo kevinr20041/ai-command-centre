@@ -1,0 +1,6 @@
+[
+  { "id": "mem-1", "agentId": "agent-youtube", "category": "strategy_success", "content": "Videos under 10 minutes with a hook in the first 8 seconds retain 20% better than longer intros.", "importance": "high", "createdAt": "2026-07-22T10:00:00.000Z" },
+  { "id": "mem-2", "agentId": "agent-youtube", "category": "strategy_failure", "content": "Clickbait-style titles increased CTR but tanked average view duration — avoid.", "importance": "medium", "createdAt": "2026-07-25T10:00:00.000Z" },
+  { "id": "mem-3", "agentId": "agent-youtube", "category": "preference", "content": "Kevin prefers thumbnails with a single bold word overlay, not full sentences.", "importance": "medium", "createdAt": "2026-07-28T10:00:00.000Z" },
+  { "id": "mem-4", "agentId": "agent-research", "category": "fact", "content": "Two Minute Papers publishes Sat mornings — good gap to publish Tue/Fri instead.", "importance": "low", "createdAt": "2026-08-01T10:00:00.000Z" }
+]

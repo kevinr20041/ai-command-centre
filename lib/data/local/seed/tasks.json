@@ -1,0 +1,15 @@
+[
+  { "id": "task-yt-1", "agentId": "agent-youtube", "title": "Creating video #14", "description": "\"5 AI Tools That Replace a Virtual Assistant\"", "status": "in_progress", "createdAt": "2026-08-04T08:00:00.000Z", "dueAt": "2026-08-05T18:00:00.000Z", "completedAt": null, "pipelineStage": "script", "valueGenerated": null, "timeSavedMinutes": null },
+  { "id": "task-yt-2", "agentId": "agent-youtube", "title": "Researched competitors", "status": "completed", "createdAt": "2026-08-04T06:00:00.000Z", "completedAt": "2026-08-04T06:40:00.000Z", "pipelineStage": "research", "valueGenerated": null, "timeSavedMinutes": 45 },
+  { "id": "task-yt-3", "agentId": "agent-youtube", "title": "Generated video ideas", "status": "completed", "createdAt": "2026-08-04T06:45:00.000Z", "completedAt": "2026-08-04T07:10:00.000Z", "pipelineStage": "idea", "valueGenerated": null, "timeSavedMinutes": 20 },
+  { "id": "task-yt-4", "agentId": "agent-youtube", "title": "Created script", "status": "completed", "createdAt": "2026-08-04T07:15:00.000Z", "completedAt": "2026-08-04T08:00:00.000Z", "pipelineStage": "script", "valueGenerated": null, "timeSavedMinutes": 60 },
+  { "id": "task-yt-5", "agentId": "agent-youtube", "title": "Generate voiceover", "status": "upcoming", "createdAt": "2026-08-04T08:00:00.000Z", "pipelineStage": "voice", "valueGenerated": null, "timeSavedMinutes": null },
+  { "id": "task-yt-6", "agentId": "agent-youtube", "title": "Create thumbnail", "status": "upcoming", "createdAt": "2026-08-04T08:00:00.000Z", "pipelineStage": "thumbnail", "valueGenerated": null, "timeSavedMinutes": null },
+  { "id": "task-yt-7", "agentId": "agent-youtube", "title": "Upload video (awaiting your approval)", "status": "upcoming", "createdAt": "2026-08-04T08:00:00.000Z", "pipelineStage": "upload", "valueGenerated": null, "timeSavedMinutes": null },
+
+  { "id": "task-res-1", "agentId": "agent-research", "title": "Found 20 new opportunities", "status": "completed", "createdAt": "2026-08-03T10:00:00.000Z", "completedAt": "2026-08-03T17:40:00.000Z", "pipelineStage": null, "valueGenerated": 0, "timeSavedMinutes": 90 },
+  { "id": "task-res-2", "agentId": "agent-research", "title": "Weekly market scan", "status": "upcoming", "createdAt": "2026-08-04T09:00:00.000Z", "dueAt": "2026-08-05T10:00:00.000Z", "pipelineStage": null },
+
+  { "id": "task-soc-1", "agentId": "agent-social", "title": "Drafting AKora Event Hire weekly post set", "status": "in_progress", "createdAt": "2026-08-04T07:55:00.000Z", "pipelineStage": null },
+  { "id": "task-soc-2", "agentId": "agent-social", "title": "Drafted Bull Power Solutions Instagram carousel", "status": "completed", "createdAt": "2026-08-04T07:00:00.000Z", "completedAt": "2026-08-04T07:50:00.000Z", "pipelineStage": null, "timeSavedMinutes": 30 }
+]

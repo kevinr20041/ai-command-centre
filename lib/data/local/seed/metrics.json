@@ -1,0 +1,8 @@
+[
+  { "id": "met-1", "agentId": "agent-youtube", "date": "2026-08-01", "tasksCompleted": 3, "successRate": 1, "timeSavedMinutes": 140, "valueGenerated": 0, "performanceScore": 88 },
+  { "id": "met-2", "agentId": "agent-youtube", "date": "2026-08-02", "tasksCompleted": 2, "successRate": 1, "timeSavedMinutes": 90, "valueGenerated": 0, "performanceScore": 84 },
+  { "id": "met-3", "agentId": "agent-youtube", "date": "2026-08-03", "tasksCompleted": 4, "successRate": 1, "timeSavedMinutes": 160, "valueGenerated": 0, "performanceScore": 91 },
+  { "id": "met-4", "agentId": "agent-youtube", "date": "2026-08-04", "tasksCompleted": 3, "successRate": 1, "timeSavedMinutes": 125, "valueGenerated": 0, "performanceScore": 90 },
+  { "id": "met-5", "agentId": "agent-research", "date": "2026-08-03", "tasksCompleted": 1, "successRate": 1, "timeSavedMinutes": 90, "valueGenerated": 0, "performanceScore": 76 },
+  { "id": "met-6", "agentId": "agent-social", "date": "2026-08-04", "tasksCompleted": 1, "successRate": 1, "timeSavedMinutes": 30, "valueGenerated": 0, "performanceScore": 72 }
+]
